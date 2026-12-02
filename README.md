@@ -1,3 +1,5 @@
 # manchini.github.io
 
-Site de desenvolvedor do Truco Gaudério Tchê. Serve o app-ads.txt do AdMob.
+Portfólio profissional de Fernando Vinícios Manchini de Souza, publicado em [https://manchini.github.io/](https://manchini.github.io/).
+
+O arquivo `app-ads.txt` na raiz é o registro do AdMob do jogo Truco Gaudério Tchê e precisa permanecer nesse caminho (`https://manchini.github.io/app-ads.txt`). A política de privacidade do jogo fica em outro repositório, servida em [https://manchini.github.io/truco-gauderio-tche-privacidade/](https://manchini.github.io/truco-gauderio-tche-privacidade/).
