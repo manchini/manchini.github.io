@@ -70,6 +70,34 @@ a:focus-visible,
   padding: 2.25rem 0 3rem;
 }
 
+
+.lang-switch {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 1.35rem;
+  font-size: 0.82rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+}
+
+.lang-switch a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.lang-switch a:hover { color: var(--blue); }
+
+.lang-switch a[aria-current="page"] {
+  color: var(--ink);
+}
+
+.lang-switch .sep {
+  color: var(--line);
+  font-weight: 400;
+}
+
 .layout {
   display: grid;
   gap: 2rem;
@@ -402,7 +430,7 @@ footer p { margin: 0 0 0.3rem; }
 }
 
 @media print {
-  .skip, .site-nav { display: none; }
+  .skip, .site-nav, .lang-switch { display: none; }
   .page { width: auto; padding: 0; }
   .sidebar { position: static; }
   a { color: inherit; text-decoration: none; }
